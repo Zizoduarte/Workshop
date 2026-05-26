@@ -1,0 +1,13 @@
+{
+  "name": "corp-text-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.js",
+    "example": "node generate.js --tipo email --tom formal --idioma pt-BR --publico \"colaboradores\" --topicos \"Prazo do envio da documentação; Reforçar canal oficial; Agradecer\""
+  },
+  "dependencies": {
+    "openai": "^5.12.2"
+  }
+}

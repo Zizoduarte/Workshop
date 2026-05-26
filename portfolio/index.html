@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Tarcísio Duarte — desenvolvedor front-end"
+    />
+    <title>Tarcísio Duarte | Front-end</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              ink: "#0b1220",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .bg-grid {
+        background-image: linear-gradient(
+            to right,
+            rgba(148, 163, 184, 0.06) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(148, 163, 184, 0.06) 1px,
+            transparent 1px
+          );
+        background-size: 48px 48px;
+      }
+      .glow {
+        background: radial-gradient(
+          ellipse 80% 50% at 50% -20%,
+          rgba(34, 211, 238, 0.18),
+          transparent 70%
+        );
+      }
+    </style>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-ink font-sans text-slate-300 antialiased">
+    <div class="fixed inset-0 glow pointer-events-none" aria-hidden="true"></div>
+    <div class="fixed inset-0 bg-grid pointer-events-none" aria-hidden="true"></div>
+
+    <a
+      href="#conteudo"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-cyan-500 focus:px-4 focus:py-2 focus:text-ink focus:outline-none"
+    >
+      Ir para o conteúdo
+    </a>
+
+    <header
+      class="sticky top-0 z-40 border-b border-slate-800/60 bg-ink/80 backdrop-blur-md"
+    >
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
+        <a href="#" class="font-mono text-sm text-cyan-400">&lt;Zizoduarte /&gt;</a>
+        <nav class="hidden items-center gap-8 text-sm font-medium md:flex" aria-label="Principal">
+          <a data-section="inicio" href="#inicio" class="text-slate-300 transition hover:text-cyan-400">Início</a>
+          <a data-section="sobre" href="#sobre" class="text-slate-300 transition hover:text-cyan-400">Sobre</a>
+          <a data-section="habilidades" href="#habilidades" class="text-slate-300 transition hover:text-cyan-400">Habilidades</a>
+          <a data-section="projetos" href="#projetos" class="text-slate-300 transition hover:text-cyan-400">Projetos</a>
+          <a data-section="contato" href="#contato" class="text-slate-300 transition hover:text-cyan-400">Contato</a>
+        </nav>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-700 p-2 text-slate-200 md:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu"
+        >
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-slate-800/60 bg-ink/95 px-4 py-4 md:hidden"
+      >
+        <nav class="flex flex-col gap-3 text-sm font-medium" aria-label="Mobile">
+          <a data-section="inicio" href="#inicio" class="py-1 text-slate-300">Início</a>
+          <a data-section="sobre" href="#sobre" class="py-1 text-slate-300">Sobre</a>
+          <a data-section="habilidades" href="#habilidades" class="py-1 text-slate-300">Habilidades</a>
+          <a data-section="projetos" href="#projetos" class="py-1 text-slate-300">Projetos</a>
+          <a data-section="contato" href="#contato" class="py-1 text-slate-300">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" class="relative mx-auto max-w-5xl px-4 pb-20 pt-12 sm:px-6 sm:pt-16">
+      <section
+        id="inicio"
+        class="flex min-h-[70vh] flex-col justify-center gap-8 sm:min-h-[75vh]"
+        aria-labelledby="hero-name"
+      >
+        <p class="font-mono text-sm text-cyan-400/90">Olá, me chamo</p>
+        <div>
+          <h1 id="hero-name" class="text-4xl font-bold tracking-tight text-slate-50 sm:text-5xl lg:text-6xl">
+            <!-- data.js -->
+          </h1>
+          <p id="hero-title" class="mt-3 text-xl font-semibold text-cyan-300/90 sm:text-2xl"></p>
+        </div>
+        <p id="hero-tagline" class="max-w-3xl text-lg leading-relaxed text-slate-400 sm:text-xl"></p>
+        <div class="flex flex-wrap gap-4">
+          <a
+            href="#projetos"
+            class="inline-flex items-center justify-center rounded-xl bg-cyan-500 px-5 py-3 text-sm font-semibold text-ink shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-400"
+          >
+            Ver projetos
+          </a>
+          <a
+            href="#contato"
+            class="inline-flex items-center justify-center rounded-xl border border-slate-600 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-cyan-500/50 hover:text-cyan-300"
+          >
+            Falar comigo
+          </a>
+        </div>
+      </section>
+
+      <section id="sobre" class="scroll-mt-24 py-16" aria-labelledby="sobre-heading">
+        <h2 id="sobre-heading" class="font-mono text-sm uppercase tracking-widest text-cyan-400/80">
+          Sobre
+        </h2>
+        <p id="about-text" class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-400"></p>
+      </section>
+
+      <section id="habilidades" class="scroll-mt-24 py-16" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="font-mono text-sm uppercase tracking-widest text-cyan-400/80">
+          Habilidades
+        </h2>
+        <p class="mt-4 max-w-2xl text-slate-400">
+          O que uso no dia a dia para entregar interfaces sólidas.
+        </p>
+        <div id="skills-grid" class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <section id="projetos" class="scroll-mt-24 py-16" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="font-mono text-sm uppercase tracking-widest text-cyan-400/80">
+          Projetos
+        </h2>
+        <p class="mt-4 max-w-2xl text-slate-400">
+          Seleção de trabalhos — substitua pelos seus links e repositórios reais em <span class="font-mono text-cyan-300/80">data.js</span>.
+        </p>
+        <div id="projects-list" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <section id="contato" class="scroll-mt-24 py-16" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="font-mono text-sm uppercase tracking-widest text-cyan-400/80">
+          Contato
+        </h2>
+        <p class="mt-4 text-slate-400">
+          Vamos conversar sobre seu próximo produto ou colaboração.
+        </p>
+        <div class="mt-10 flex flex-col gap-6 rounded-2xl border border-slate-800/80 bg-slate-900/30 p-8 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p class="text-sm text-slate-500">E-mail</p>
+            <a id="contact-email" class="mt-1 block text-lg font-medium text-cyan-400 hover:underline" href="#"></a>
+            <p class="mt-4 text-sm text-slate-500">Local</p>
+            <p id="contact-location" class="mt-1 text-slate-300"></p>
+          </div>
+          <div class="flex gap-4">
+            <a
+              id="link-github"
+              class="rounded-xl border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-cyan-500/50 hover:text-cyan-300"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              id="link-linkedin"
+              class="rounded-xl border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-cyan-500/50 hover:text-cyan-300"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative border-t border-slate-800/60 py-8 text-center text-sm text-slate-500">
+      <p id="footer-copy"></p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
